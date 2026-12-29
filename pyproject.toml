@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kodamataima"
+version = "0.2.0"
+description = "KodamaTaima — the guardian spirit of the grow: an autonomous cultivation agent."
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

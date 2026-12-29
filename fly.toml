@@ -1,0 +1,17 @@
+# Demo deployment. Rename `app` if the name is taken on your account.
+# Connector credentials never go here or in the image: configure the
+# connector endpoints as secrets on the platform side.
+app = "kodama-taima"
+primary_region = "iad"
+
+[build]
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = true
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[vm]]
+  size = "shared-cpu-1x"
